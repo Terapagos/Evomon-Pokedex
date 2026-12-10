@@ -708,8 +708,8 @@ async function createCatalog(): Promise<unknown> {
     else {
       if (supplied.evolutionLine.length > 1) {
         existing.evolutionLine = [...supplied.evolutionLine];
-        existing.stage = supplied.stage;
       }
+      if (supplied.stage !== "Unclassified") existing.stage = supplied.stage;
       if (moves.length) existing.moves = moves;
       if (supplied.legendaryTrait) {
         existing.legendaryTrait = supplied.legendaryTrait;
