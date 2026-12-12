@@ -3065,15 +3065,231 @@
       "baseStats": {},
       "shinyBaseStats": {},
       "shinyStatsRecorded": false,
-      "legendaryTrait": null,
-      "legendaryTraitEffect": null,
+      "legendaryTrait": "Manifest",
+      "legendaryTraitEffect": "When a skill clears your abnormal statuses, SpA +2 stages for each type cleared.",
       "catchLocation": "Not recorded",
       "eventStatus": "Not recorded",
       "evolutionLine": [
         "Jingleaf"
       ],
-      "moves": [],
-      "sourceUrl": "https://i.e-z.host/%F0%9F%93%B8/6dukieji.gif"
+      "moves": [
+        {
+          "name": "Flash Strike",
+          "element": "normal",
+          "category": "special",
+          "description": "Deals Special damage to one target.",
+          "obtained": "via Level up.",
+          "unlockLevel": 1,
+          "slot": "level",
+          "power": "40",
+          "uses": 30,
+          "tags": [
+            "Sp. Atk",
+            "Single target"
+          ]
+        },
+        {
+          "name": "Fighting Will 1",
+          "element": "normal",
+          "category": "status",
+          "description": "Increases SpA by 5.",
+          "obtained": "via Level up.",
+          "power": "—",
+          "uses": 15,
+          "tags": [
+            "Support",
+            "Single target"
+          ],
+          "unlockLevel": 1,
+          "slot": "level"
+        },
+        {
+          "name": "Psychic Blast",
+          "element": "psychic",
+          "category": "special",
+          "description": "Deals Special damage to the target.",
+          "obtained": "via Level up.",
+          "unlockLevel": 10,
+          "slot": "level",
+          "power": "50",
+          "uses": 30,
+          "tags": [
+            "Sp. Atk",
+            "Single target"
+          ]
+        },
+        {
+          "name": "Hallucination",
+          "element": "psychic",
+          "category": "status",
+          "description": "Inflicts 3 stacks of [Psymark] to one target.",
+          "obtained": "via Level up.",
+          "unlockLevel": 20,
+          "slot": "level",
+          "power": "—",
+          "uses": 10,
+          "tags": [
+            "Status condition",
+            "Single target"
+          ]
+        },
+        {
+          "name": "Wondrous Gleam",
+          "element": "psychic",
+          "category": "physical",
+          "description": "Deals Physical damage to the target, and inflicts 1 stack of [Psymark].",
+          "power": "60",
+          "uses": 15,
+          "tags": [
+            "Physical",
+            "Status condition",
+            "Single target"
+          ],
+          "obtained": "via Level up.",
+          "unlockLevel": 40,
+          "slot": "level"
+        },
+        {
+          "name": "Encore",
+          "element": "normal",
+          "category": "status",
+          "description": "Forces the target to repeat its last used skill on its next turn.",
+          "obtained": "via Level up.",
+          "unlockLevel": 50,
+          "slot": "level",
+          "power": "—",
+          "uses": 5,
+          "tags": [
+            "Single target"
+          ]
+        },
+        {
+          "name": "Fluorescent Trail",
+          "element": "psychic",
+          "category": "physical",
+          "description": "Deals Physical damage to the target, and removes the target's stat boosts.",
+          "power": "75",
+          "uses": 15,
+          "tags": [
+            "Physical",
+            "Support",
+            "Single target"
+          ],
+          "obtained": "via Level up.",
+          "unlockLevel": 60,
+          "slot": "level"
+        },
+        {
+          "name": "Shockwave",
+          "element": "normal",
+          "category": "special",
+          "description": "Deals Special damage to the target, and lowers the target's Spe by 1 stage.",
+          "obtained": "via Level up.",
+          "unlockLevel": 70,
+          "slot": "level",
+          "power": "90",
+          "uses": 5,
+          "tags": [
+            "Sp. Atk",
+            "Support",
+            "Single target"
+          ]
+        },
+        {
+          "name": "Psychic Cast",
+          "element": "psychic",
+          "category": "special",
+          "description": "Deals Special damage to the target, and +40 Power against Evomons with [Psymark].",
+          "obtained": "via Level up.",
+          "unlockLevel": 90,
+          "slot": "level",
+          "power": "85",
+          "uses": 10,
+          "tags": [
+            "Sp. Atk",
+            "Single target"
+          ]
+        },
+        {
+          "name": "Protect",
+          "element": "normal",
+          "category": "status",
+          "description": "Grants +1 Priority and becomes immune to damage this turn. When hit, reduce attacker 1 PP.",
+          "obtained": "via Level up.",
+          "unlockLevel": 100,
+          "slot": "level",
+          "power": "—",
+          "uses": 3,
+          "tags": [
+            "Priority",
+            "Single target"
+          ]
+        },
+        {
+          "name": "Psychic Crush",
+          "element": "psychic",
+          "category": "physical",
+          "description": "Deals Physical damage to the target, and gains +10 Power per Atk stage raised on the target.",
+          "obtained": "via Level up.",
+          "unlockLevel": 120,
+          "slot": "level",
+          "power": "95",
+          "uses": 5,
+          "tags": [
+            "Physical",
+            "Support",
+            "Single target"
+          ]
+        },
+        {
+          "name": "Dazzling Eye",
+          "element": "psychic",
+          "category": "special",
+          "description": "Deals Special damage to the target. Removes your Evomon's status conditions and stat drops, and gains +10 Power for each one removed.",
+          "power": "120",
+          "uses": 5,
+          "tags": [
+            "Sp. Atk",
+            "Support",
+            "Single target"
+          ],
+          "obtained": "via Level up.",
+          "unlockLevel": 140,
+          "slot": "level"
+        },
+        {
+          "name": "Flash Nova 3",
+          "element": "psychic",
+          "category": "special",
+          "description": "Deals Special damage to the target, and inflicts 1 stack each of [Paralysis], [Frostbite], and [Bleed] on your Evomon.",
+          "obtained": "Ultimate (rank III recorded by owner).",
+          "unlockLevel": 150,
+          "slot": "ultimate",
+          "power": "270",
+          "uses": null,
+          "tags": [
+            "Sp. Atk",
+            "Status condition",
+            "Single target"
+          ]
+        },
+        {
+          "name": "Mind Disrupt",
+          "element": "psychic",
+          "category": "special",
+          "description": "Deals Special damage to the target.",
+          "obtained": "Skill Cache (owner-confirmed).",
+          "unlockLevel": null,
+          "slot": "cache",
+          "power": "120",
+          "uses": 5,
+          "tags": [
+            "Sp. Atk",
+            "Single target"
+          ]
+        }
+      ],
+      "sourceUrl": "https://i.e-z.host/%F0%9F%93%B8/34qpchcv.gif"
     }
   ],
   "artwork": {
