@@ -1,0 +1,114 @@
+{
+  "source": "https://i.e-z.host/%F0%9F%93%B8/6dukieji.gif",
+  "notes": "Native 59px illustrated cards from the supplied 800x599 GIF. Existing 134px cards are retained. Normal Rimelord is a silhouette and is not used. No stats, moves, stages, traits or evolution relationships are visible for these entries.",
+  "images": [
+    {
+      "dexNumber": 125,
+      "variant": "normal",
+      "file": "artwork/recording-dec11/125-normal.png",
+      "gifFrame": 150,
+      "box": [
+        169,
+        123,
+        228,
+        182
+      ]
+    },
+    {
+      "dexNumber": 125,
+      "variant": "shiny",
+      "file": "artwork/recording-dec11/125-shiny.png",
+      "gifFrame": 300,
+      "box": [
+        169,
+        165,
+        228,
+        224
+      ]
+    },
+    {
+      "dexNumber": 126,
+      "variant": "normal",
+      "file": "artwork/recording-dec11/126-normal.png",
+      "gifFrame": 150,
+      "box": [
+        25,
+        202,
+        84,
+        261
+      ]
+    },
+    {
+      "dexNumber": 126,
+      "variant": "shiny",
+      "file": "artwork/recording-dec11/126-shiny.png",
+      "gifFrame": 300,
+      "box": [
+        25,
+        244,
+        84,
+        303
+      ]
+    },
+    {
+      "dexNumber": 127,
+      "variant": "shiny",
+      "file": "artwork/recording-dec11/127-shiny.png",
+      "gifFrame": 300,
+      "box": [
+        97,
+        244,
+        156,
+        303
+      ]
+    },
+    {
+      "dexNumber": 128,
+      "variant": "normal",
+      "file": "artwork/recording-dec11/128-normal.png",
+      "gifFrame": 150,
+      "box": [
+        169,
+        202,
+        228,
+        261
+      ]
+    },
+    {
+      "dexNumber": 128,
+      "variant": "shiny",
+      "file": "artwork/recording-dec11/128-shiny.png",
+      "gifFrame": 300,
+      "box": [
+        169,
+        244,
+        228,
+        303
+      ]
+    },
+    {
+      "dexNumber": 129,
+      "variant": "normal",
+      "file": "artwork/recording-dec11/129-normal.png",
+      "gifFrame": 150,
+      "box": [
+        25,
+        281,
+        84,
+        340
+      ]
+    },
+    {
+      "dexNumber": 129,
+      "variant": "shiny",
+      "file": "artwork/recording-dec11/129-shiny.png",
+      "gifFrame": 300,
+      "box": [
+        25,
+        323,
+        84,
+        382
+      ]
+    }
+  ]
+}

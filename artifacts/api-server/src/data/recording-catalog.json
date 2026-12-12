@@ -2497,6 +2497,123 @@
         }
       ],
       "sourceUrl": "https://evomon.dat.place/"
+    },
+    {
+      "id": "creamicle",
+      "dexNumber": 125,
+      "name": "Creamicle",
+      "element": [
+        "ice"
+      ],
+      "stage": "Unclassified",
+      "image": "https://evomon.dat.place/artwork/recording-dec11/125-normal.png",
+      "shinyImage": "https://evomon.dat.place/artwork/recording-dec11/125-shiny.png",
+      "baseStats": {},
+      "shinyBaseStats": {},
+      "shinyStatsRecorded": false,
+      "legendaryTrait": null,
+      "legendaryTraitEffect": null,
+      "catchLocation": "Not recorded",
+      "eventStatus": "Not recorded",
+      "evolutionLine": [
+        "Creamicle"
+      ],
+      "moves": [],
+      "sourceUrl": "https://i.e-z.host/%F0%9F%93%B8/6dukieji.gif"
+    },
+    {
+      "id": "frostcone",
+      "dexNumber": 126,
+      "name": "Frostcone",
+      "element": [
+        "ice"
+      ],
+      "stage": "Unclassified",
+      "image": "https://evomon.dat.place/artwork/recording-dec11/126-normal.png",
+      "shinyImage": "https://evomon.dat.place/artwork/recording-dec11/126-shiny.png",
+      "baseStats": {},
+      "shinyBaseStats": {},
+      "shinyStatsRecorded": false,
+      "legendaryTrait": null,
+      "legendaryTraitEffect": null,
+      "catchLocation": "Not recorded",
+      "eventStatus": "Not recorded",
+      "evolutionLine": [
+        "Frostcone"
+      ],
+      "moves": [],
+      "sourceUrl": "https://i.e-z.host/%F0%9F%93%B8/6dukieji.gif"
+    },
+    {
+      "id": "rimelord",
+      "dexNumber": 127,
+      "name": "Rimelord",
+      "element": [
+        "ice",
+        "light"
+      ],
+      "stage": "Unclassified",
+      "image": null,
+      "shinyImage": "https://evomon.dat.place/artwork/recording-dec11/127-shiny.png",
+      "baseStats": {},
+      "shinyBaseStats": {},
+      "shinyStatsRecorded": false,
+      "legendaryTrait": null,
+      "legendaryTraitEffect": null,
+      "catchLocation": "Not recorded",
+      "eventStatus": "Not recorded",
+      "evolutionLine": [
+        "Rimelord"
+      ],
+      "moves": [],
+      "sourceUrl": "https://i.e-z.host/%F0%9F%93%B8/6dukieji.gif"
+    },
+    {
+      "id": "ginghex",
+      "dexNumber": 128,
+      "name": "Ginghex",
+      "element": [
+        "ground",
+        "fire"
+      ],
+      "stage": "Unclassified",
+      "image": "https://evomon.dat.place/artwork/recording-dec11/128-normal.png",
+      "shinyImage": "https://evomon.dat.place/artwork/recording-dec11/128-shiny.png",
+      "baseStats": {},
+      "shinyBaseStats": {},
+      "shinyStatsRecorded": false,
+      "legendaryTrait": null,
+      "legendaryTraitEffect": null,
+      "catchLocation": "Not recorded",
+      "eventStatus": "Not recorded",
+      "evolutionLine": [
+        "Ginghex"
+      ],
+      "moves": [],
+      "sourceUrl": "https://i.e-z.host/%F0%9F%93%B8/6dukieji.gif"
+    },
+    {
+      "id": "jingleaf",
+      "dexNumber": 129,
+      "name": "Jingleaf",
+      "element": [
+        "psychic"
+      ],
+      "stage": "Unclassified",
+      "image": "https://evomon.dat.place/artwork/recording-dec11/129-normal.png",
+      "shinyImage": "https://evomon.dat.place/artwork/recording-dec11/129-shiny.png",
+      "baseStats": {},
+      "shinyBaseStats": {},
+      "shinyStatsRecorded": false,
+      "legendaryTrait": null,
+      "legendaryTraitEffect": null,
+      "catchLocation": "Not recorded",
+      "eventStatus": "Not recorded",
+      "evolutionLine": [
+        "Jingleaf"
+      ],
+      "moves": [],
+      "sourceUrl": "https://i.e-z.host/%F0%9F%93%B8/6dukieji.gif"
     }
   ],
   "artwork": {
@@ -2981,6 +3098,25 @@
     },
     "98": {
       "shinyImage": "https://evomon.dat.place/artwork/shiny-cards/098.png"
+    },
+    "125": {
+      "image": "https://evomon.dat.place/artwork/recording-dec11/125-normal.png",
+      "shinyImage": "https://evomon.dat.place/artwork/recording-dec11/125-shiny.png"
+    },
+    "126": {
+      "image": "https://evomon.dat.place/artwork/recording-dec11/126-normal.png",
+      "shinyImage": "https://evomon.dat.place/artwork/recording-dec11/126-shiny.png"
+    },
+    "127": {
+      "shinyImage": "https://evomon.dat.place/artwork/recording-dec11/127-shiny.png"
+    },
+    "128": {
+      "image": "https://evomon.dat.place/artwork/recording-dec11/128-normal.png",
+      "shinyImage": "https://evomon.dat.place/artwork/recording-dec11/128-shiny.png"
+    },
+    "129": {
+      "image": "https://evomon.dat.place/artwork/recording-dec11/129-normal.png",
+      "shinyImage": "https://evomon.dat.place/artwork/recording-dec11/129-shiny.png"
     }
   }
 }
