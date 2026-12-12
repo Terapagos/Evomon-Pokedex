@@ -3042,15 +3042,246 @@
       "baseStats": {},
       "shinyBaseStats": {},
       "shinyStatsRecorded": false,
-      "legendaryTrait": null,
-      "legendaryTraitEffect": null,
+      "legendaryTrait": "CheatDeath",
+      "legendaryTraitEffect": "Survives the first fatal hit with 1 HP.",
       "catchLocation": "Not recorded",
       "eventStatus": "Not recorded",
       "evolutionLine": [
         "Ginghex"
       ],
-      "moves": [],
-      "sourceUrl": "https://i.e-z.host/%F0%9F%93%B8/6dukieji.gif"
+      "moves": [
+        {
+          "name": "Flash Strike",
+          "element": "normal",
+          "category": "special",
+          "description": "Deals Special damage to one target.",
+          "obtained": "via Level up.",
+          "unlockLevel": 1,
+          "slot": "level",
+          "power": "40",
+          "uses": 30,
+          "tags": [
+            "Sp. Atk",
+            "Single target"
+          ]
+        },
+        {
+          "name": "Fighting Will 1",
+          "element": "normal",
+          "category": "status",
+          "description": "Increases SpA by 5.",
+          "obtained": "via Level up.",
+          "power": "—",
+          "uses": 15,
+          "tags": [
+            "Support",
+            "Single target"
+          ],
+          "unlockLevel": 1,
+          "slot": "level"
+        },
+        {
+          "name": "Mud Slap",
+          "element": "ground",
+          "category": "special",
+          "description": "Deals Special damage to the target.",
+          "obtained": "via Level up.",
+          "unlockLevel": 10,
+          "slot": "level",
+          "power": "60",
+          "uses": 20,
+          "tags": [
+            "Sp. Atk",
+            "Single target"
+          ]
+        },
+        {
+          "name": "Mirage",
+          "element": "fire",
+          "category": "status",
+          "description": "Changes the weather to [Volcanic Eruption].",
+          "obtained": "via Level up.",
+          "unlockLevel": 20,
+          "slot": "level",
+          "power": "--",
+          "uses": 5,
+          "tags": [
+            "Weather"
+          ]
+        },
+        {
+          "name": "Earthquake",
+          "element": "ground",
+          "category": "special",
+          "description": "Deals Special damage to all targets.",
+          "obtained": "via Level up.",
+          "power": "60",
+          "uses": 10,
+          "tags": [
+            "Sp. Atk",
+            "AoE"
+          ],
+          "unlockLevel": 40,
+          "slot": "level"
+        },
+        {
+          "name": "Heavy Trample",
+          "element": "ground",
+          "category": "physical",
+          "description": "Deals Physical damage to the target.",
+          "power": "80",
+          "uses": 15,
+          "tags": [
+            "Physical",
+            "Single target"
+          ],
+          "obtained": "via Level up.",
+          "unlockLevel": 50,
+          "slot": "level"
+        },
+        {
+          "name": "Wildfire",
+          "element": "fire",
+          "category": "special",
+          "description": "Deals Special damage to the target, and +40 Power against Evomons with [Burn].",
+          "obtained": "via Level up.",
+          "unlockLevel": 60,
+          "slot": "level",
+          "power": "80",
+          "uses": 10,
+          "tags": [
+            "Sp. Atk",
+            "Single target"
+          ]
+        },
+        {
+          "name": "Cremate",
+          "element": "fire",
+          "category": "status",
+          "description": "Doubles the target's existing [Burn] stacks.",
+          "obtained": "via Level up.",
+          "power": "—",
+          "uses": 5,
+          "tags": [
+            "Support",
+            "Status condition",
+            "Single target"
+          ],
+          "unlockLevel": 70,
+          "slot": "level"
+        },
+        {
+          "name": "Iron Fortress",
+          "element": "normal",
+          "category": "status",
+          "description": "Increases Def and SpD by 5.",
+          "obtained": "via Level up.",
+          "unlockLevel": 90,
+          "slot": "level",
+          "power": "—",
+          "uses": 10,
+          "tags": [
+            "Support",
+            "Single target"
+          ]
+        },
+        {
+          "name": "Full Purify",
+          "element": "normal",
+          "category": "status",
+          "description": "Removes all stat debuffs and status conditions from your Evomon.",
+          "obtained": "via Level up.",
+          "power": "—",
+          "uses": 10,
+          "tags": [
+            "Support",
+            "Single target"
+          ],
+          "unlockLevel": 100,
+          "slot": "level"
+        },
+        {
+          "name": "Fissure",
+          "element": "ground",
+          "category": "special",
+          "description": "Deals Special damage to the target, and lowers the target's Spe by 1 stage.",
+          "obtained": "via Level up.",
+          "unlockLevel": 120,
+          "slot": "level",
+          "power": "115",
+          "uses": 5,
+          "tags": [
+            "Sp. Atk",
+            "Support",
+            "Single target"
+          ]
+        },
+        {
+          "name": "Flame Ring",
+          "element": "fire",
+          "category": "special",
+          "description": "Deals Special damage to the target. For the next 2 turns, your side takes 50% less damage.",
+          "power": "100",
+          "uses": 5,
+          "tags": [
+            "Sp. Atk",
+            "Support",
+            "Single target"
+          ],
+          "obtained": "via Level up.",
+          "unlockLevel": 140,
+          "slot": "level"
+        },
+        {
+          "name": "Shatter Cross 3",
+          "element": "ground",
+          "category": "special",
+          "description": "Deals Special damage to the target. Gains +5 Power for every 5% of max HP lost, rounded down (98% counts as 95%).",
+          "obtained": "Ultimate (rank III recorded by owner).",
+          "unlockLevel": 150,
+          "slot": "ultimate",
+          "power": "220",
+          "uses": null,
+          "tags": [
+            "Sp. Atk",
+            "Support",
+            "Single target"
+          ]
+        },
+        {
+          "name": "Spark Strike",
+          "element": "fire",
+          "category": "physical",
+          "description": "Deals Physical damage to the target, and inflicts 2 stacks of [Burn].",
+          "obtained": "Skill Cache (owner-confirmed).",
+          "unlockLevel": null,
+          "slot": "cache",
+          "power": "80",
+          "uses": 10,
+          "tags": [
+            "Physical",
+            "Status condition",
+            "Single target"
+          ]
+        },
+        {
+          "name": "Ruthless Rush",
+          "element": "ground",
+          "category": "physical",
+          "description": "Deals Physical damage to the target, and gains +10 Skill Power per Def stage lowered on the target.",
+          "obtained": "Skill Cache (owner-confirmed).",
+          "unlockLevel": null,
+          "slot": "cache",
+          "power": "100",
+          "uses": 5,
+          "tags": [
+            "Physical",
+            "Support",
+            "Single target"
+          ]
+        }
+      ],
+      "sourceUrl": "https://i.e-z.host/%F0%9F%93%B8/mexho5a5.gif"
     },
     {
       "id": "jingleaf",
