@@ -1,113 +1,113 @@
 {
   "source": "https://i.e-z.host/%F0%9F%93%B8/6dukieji.gif",
-  "notes": "Cards replaced by cleaner owner-supplied still screenshots. Native 59px crops, no upscaling or synthesis. #127 name corrected to Rimehart from the clear shiny screenshot. Its normal card remains a silhouette and is not used.",
+  "notes": "Cards replaced with native 134px crops from owner-supplied 1920x1009 screenshots, matching the resolution of the older cards. No upscaling or synthesis. #127 is Rimehart; its normal card remains a hidden silhouette and is not used.",
   "images": [
     {
       "dexNumber": 125,
       "variant": "normal",
       "file": "artwork/recording-dec11/125-normal.png",
-      "source": "https://i.e-z.host/%F0%9F%93%B8/jh4z93uy.png",
+      "source": "https://i.e-z.host/%F0%9F%93%B8/qr266ec3.png",
       "box": [
-        169,
-        220,
-        228,
-        279
+        441,
+        217,
+        575,
+        351
       ]
     },
     {
       "dexNumber": 126,
       "variant": "normal",
       "file": "artwork/recording-dec11/126-normal.png",
-      "source": "https://i.e-z.host/%F0%9F%93%B8/jh4z93uy.png",
+      "source": "https://i.e-z.host/%F0%9F%93%B8/qr266ec3.png",
       "box": [
-        25,
-        299,
-        84,
-        358
+        117,
+        394,
+        251,
+        528
       ]
     },
     {
       "dexNumber": 128,
       "variant": "normal",
       "file": "artwork/recording-dec11/128-normal.png",
-      "source": "https://i.e-z.host/%F0%9F%93%B8/jh4z93uy.png",
+      "source": "https://i.e-z.host/%F0%9F%93%B8/qr266ec3.png",
       "box": [
-        169,
-        299,
-        228,
-        358
+        441,
+        394,
+        575,
+        528
       ]
     },
     {
       "dexNumber": 129,
       "variant": "normal",
       "file": "artwork/recording-dec11/129-normal.png",
-      "source": "https://i.e-z.host/%F0%9F%93%B8/jh4z93uy.png",
+      "source": "https://i.e-z.host/%F0%9F%93%B8/qr266ec3.png",
       "box": [
-        25,
-        378,
-        84,
-        437
+        117,
+        572,
+        251,
+        706
       ]
     },
     {
       "dexNumber": 125,
       "variant": "shiny",
       "file": "artwork/recording-dec11/125-shiny.png",
-      "source": "https://i.e-z.host/%F0%9F%93%B8/r8gb8rb1.png",
+      "source": "https://i.e-z.host/%F0%9F%93%B8/8n55brei.png",
       "box": [
-        169,
-        165,
-        228,
-        224
+        441,
+        203,
+        575,
+        337
       ]
     },
     {
       "dexNumber": 126,
       "variant": "shiny",
       "file": "artwork/recording-dec11/126-shiny.png",
-      "source": "https://i.e-z.host/%F0%9F%93%B8/r8gb8rb1.png",
+      "source": "https://i.e-z.host/%F0%9F%93%B8/8n55brei.png",
       "box": [
-        25,
-        244,
-        84,
-        303
+        117,
+        380,
+        251,
+        514
       ]
     },
     {
       "dexNumber": 127,
       "variant": "shiny",
       "file": "artwork/recording-dec11/127-shiny.png",
-      "source": "https://i.e-z.host/%F0%9F%93%B8/r8gb8rb1.png",
+      "source": "https://i.e-z.host/%F0%9F%93%B8/8n55brei.png",
       "box": [
-        97,
-        244,
-        156,
-        303
+        279,
+        380,
+        413,
+        514
       ]
     },
     {
       "dexNumber": 128,
       "variant": "shiny",
       "file": "artwork/recording-dec11/128-shiny.png",
-      "source": "https://i.e-z.host/%F0%9F%93%B8/r8gb8rb1.png",
+      "source": "https://i.e-z.host/%F0%9F%93%B8/8n55brei.png",
       "box": [
-        169,
-        244,
-        228,
-        303
+        441,
+        380,
+        575,
+        514
       ]
     },
     {
       "dexNumber": 129,
       "variant": "shiny",
       "file": "artwork/recording-dec11/129-shiny.png",
-      "source": "https://i.e-z.host/%F0%9F%93%B8/r8gb8rb1.png",
+      "source": "https://i.e-z.host/%F0%9F%93%B8/8n55brei.png",
       "box": [
-        25,
-        323,
-        84,
-        382
+        117,
+        558,
+        251,
+        692
       ]
     }
   ]
