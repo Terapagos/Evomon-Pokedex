@@ -2717,6 +2717,36 @@
             "Physical",
             "Single target"
           ]
+        },
+        {
+          "name": "Store Power",
+          "element": "normal",
+          "category": "status",
+          "description": "Guarantees critical hits for the next 2 turns.",
+          "obtained": "Skill Cache (owner-confirmed).",
+          "unlockLevel": null,
+          "slot": "cache",
+          "power": "—",
+          "uses": 10,
+          "tags": [
+            "Single target"
+          ]
+        },
+        {
+          "name": "Ice Mist",
+          "element": "ice",
+          "category": "physical",
+          "description": "Deals Physical damage to the target; removes all status conditions from your Evomon.",
+          "obtained": "Skill Cache (owner-confirmed).",
+          "unlockLevel": null,
+          "slot": "cache",
+          "power": "120",
+          "uses": null,
+          "tags": [
+            "Physical",
+            "Support",
+            "Single target"
+          ]
         }
       ],
       "sourceUrl": "https://i.e-z.host/%F0%9F%93%B8/80h5tehh.gif"
@@ -2938,6 +2968,36 @@
           "uses": null,
           "tags": [
             "Physical",
+            "Single target"
+          ]
+        },
+        {
+          "name": "Store Power",
+          "element": "normal",
+          "category": "status",
+          "description": "Guarantees critical hits for the next 2 turns.",
+          "obtained": "Skill Cache (owner-confirmed).",
+          "unlockLevel": null,
+          "slot": "cache",
+          "power": "—",
+          "uses": 10,
+          "tags": [
+            "Single target"
+          ]
+        },
+        {
+          "name": "Ice Mist",
+          "element": "ice",
+          "category": "physical",
+          "description": "Deals Physical damage to the target; removes all status conditions from your Evomon.",
+          "obtained": "Skill Cache (owner-confirmed).",
+          "unlockLevel": null,
+          "slot": "cache",
+          "power": "120",
+          "uses": null,
+          "tags": [
+            "Physical",
+            "Support",
             "Single target"
           ]
         }
