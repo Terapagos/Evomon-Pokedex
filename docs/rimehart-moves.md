@@ -17,4 +17,4 @@ IceSig: After defeating: restores 2 Energy.
 
 Skill Cache: Radiance Cannon. Light, Special, 120 power. Deals Special damage to the target; if your Evomon has 4 or less Ultimate Energy, restores 1 Ultimate Energy. Uses 5 from the existing move definition. No level requirement.
 
-Base and shiny stats, stage, and location remain unrecorded. Artwork is unchanged.
+Stage 1 confirmed by owner. Base and shiny stats and location remain unrecorded. Artwork is unchanged.

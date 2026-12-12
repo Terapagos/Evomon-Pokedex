@@ -14,4 +14,4 @@ CheatDeath: Survives the first fatal hit with 1 HP.
 
 Skill Cache: Spark Strike and Ruthless Rush, confirmed by owner. Both use their existing move definitions and have no level requirement.
 
-Base and shiny stats, stage, and location remain unrecorded. Artwork is unchanged.
+Stage 1 confirmed by owner. Base and shiny stats and location remain unrecorded. Artwork is unchanged.

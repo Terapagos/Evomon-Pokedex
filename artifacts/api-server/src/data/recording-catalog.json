@@ -3012,7 +3012,7 @@
         "ice",
         "light"
       ],
-      "stage": "Unclassified",
+      "stage": "Stage 1",
       "image": null,
       "shinyImage": "https://evomon.dat.place/artwork/recording-dec11/127-shiny.png",
       "baseStats": {},
@@ -3257,7 +3257,7 @@
         "ground",
         "fire"
       ],
-      "stage": "Unclassified",
+      "stage": "Stage 1",
       "image": "https://evomon.dat.place/artwork/recording-dec11/128-normal.png",
       "shinyImage": "https://evomon.dat.place/artwork/recording-dec11/128-shiny.png",
       "baseStats": {},
@@ -3511,7 +3511,7 @@
       "element": [
         "psychic"
       ],
-      "stage": "Unclassified",
+      "stage": "Stage 1",
       "image": "https://evomon.dat.place/artwork/recording-dec11/129-normal.png",
       "shinyImage": "https://evomon.dat.place/artwork/recording-dec11/129-shiny.png",
       "baseStats": {},

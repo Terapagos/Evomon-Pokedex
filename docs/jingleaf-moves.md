@@ -18,4 +18,4 @@ Manifest: When a skill clears your abnormal statuses, SpA +2 stages for each typ
 
 Skill Cache: Mind Disrupt, confirmed by owner, using the existing Psychic/Special 120-power, 5-use definition. Fighting Will II is intentionally excluded at the owner's request.
 
-Base and shiny stats, evolution stage, and location remain unrecorded. Artwork is unchanged.
+Stage 1 confirmed by owner. Base and shiny stats and location remain unrecorded. Artwork is unchanged.
