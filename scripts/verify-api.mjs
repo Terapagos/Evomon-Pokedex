@@ -34,6 +34,7 @@ for (const [name, moves] of Object.entries(supplement.learnsets)) {
       && (move.slot === 'ultimate') === (slot === 'ultimate'));
     assert.equal(matches.length, 1, `${name}: expected exactly one ${moveName} at level ${level}`);
     const move = matches[0];
+    if (slot === 'cache') assert.equal(move.slot, 'cache', `${name}: ${moveName} must be a Skill Cache move`);
     assert(move.description && move.element && move.category, `${name}: incomplete ${moveName} details`);
     verifiedMoves++;
   }

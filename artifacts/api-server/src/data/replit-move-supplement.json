@@ -1114,6 +1114,33 @@
         "Physical",
         "Single target"
       ]
+    },
+    "Wing Blade": {
+      "name": "Wing Blade",
+      "element": "bug",
+      "category": "physical",
+      "description": "Deals Physical damage to the target with +20 Power per use.",
+      "obtained": "Skill Cache (owner-confirmed).",
+      "power": "100",
+      "uses": 5,
+      "tags": [
+        "Physical",
+        "Single target"
+      ]
+    },
+    "Ice Mist": {
+      "name": "Ice Mist",
+      "element": "ice",
+      "category": "physical",
+      "description": "Deals Physical damage to the target; removes all status conditions from your Evomon.",
+      "obtained": "Skill Cache (owner-confirmed).",
+      "power": "120",
+      "uses": null,
+      "tags": [
+        "Physical",
+        "Support",
+        "Single target"
+      ]
     }
   },
   "learnsets": {
@@ -2578,6 +2605,16 @@
         "Dawnstrike",
         null,
         "level"
+      ],
+      [
+        "Flame Tear",
+        null,
+        "cache"
+      ],
+      [
+        "Wing Blade",
+        null,
+        "cache"
       ]
     ],
     "Rillfin": [
@@ -2850,6 +2887,20 @@
         "Intimidation",
         null,
         "level"
+      ]
+    ],
+    "Snaero": [
+      [
+        "Ice Mist",
+        null,
+        "cache"
+      ]
+    ],
+    "Snaerolf": [
+      [
+        "Ice Mist",
+        null,
+        "cache"
       ]
     ]
   },
