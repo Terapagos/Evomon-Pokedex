@@ -27,6 +27,7 @@ const stageFor = (entry: Evomon) => entry.stage || 'Unclassified';
 const imageFor = (entry: Evomon, variant: Variant) => variant === 'shiny' ? entry.shinyImage : entry.image;
 const statsFor = (entry: Evomon, variant: Variant): Record<string, number> => variant === 'shiny' ? (entry.shinyBaseStats ?? entry.baseStats ?? {}) : (entry.baseStats ?? {});
 const missing = 'Not recorded in current wiki notes';
+const movesForDisplay = (moves: EvomonMove[] = []) => moves.filter((move) => move.slot !== 'ultimate' || /\s(?:3|III)$/i.test(move.name));
 
 function Artwork({ entry, variant, large = false }: { entry: Evomon; variant: Variant; large?: boolean }) {
   const src = imageFor(entry, variant);
@@ -320,7 +321,7 @@ function MoveCard({ move }: { move: EvomonMove }) {
 }
 
 function Moveset({ moves }: { moves?: EvomonMove[] }) {
-  const recordedMoves = Array.isArray(moves) ? moves : [];
+  const recordedMoves = movesForDisplay(Array.isArray(moves) ? moves : []);
   return (
     <section className="moves-section" data-testid="section-moveset">
       <div className="moves-heading">
@@ -339,8 +340,8 @@ type SkillIndexEntry = {
   key: string;
   move: EvomonMove;
   displayName: string;
-  ultimateRange?: string;
-  learners: Array<{ entry: Evomon; unlockLevel: number | null; slot: string; ultimateRange?: string }>;
+  ultimateRank?: string;
+  learners: Array<{ entry: Evomon; unlockLevel: number | null; slot: string; ultimateRank?: string }>;
 };
 
 type SkillElementStyle = BattleMoveStyle;
@@ -373,18 +374,18 @@ function skillIndexFor(catalog: Evomon[]): SkillIndexEntry[] {
   for (const entry of catalog) {
     const baseName = entry.evolutionLine?.[0];
     const baseEntry = (baseName ? entriesByName.get(baseName) : undefined) ?? entry;
-    for (const move of entry.moves ?? []) {
-      const ultimateMatch = move.slot === 'ultimate' ? move.name.match(/^(.*) ([1-3])$/) : null;
+    for (const move of movesForDisplay(entry.moves)) {
+      const ultimateMatch = move.slot === 'ultimate' ? move.name.match(/^(.*) (?:3|III)$/i) : null;
       const displayName = ultimateMatch?.[1] || move.name;
       const key = ultimateMatch ? `ultimate:${displayName}` : `move:${move.name}`;
       const current = byName.get(key) ?? {
         key,
         move,
         displayName,
-        ultimateRange: ultimateMatch ? '1 → 3' : undefined,
+        ultimateRank: ultimateMatch ? '3' : undefined,
         learners: [],
       };
-      const learner = { entry: baseEntry, unlockLevel: move.unlockLevel, slot: move.slot, ultimateRange: ultimateMatch ? '1 → 3' : undefined };
+      const learner = { entry: baseEntry, unlockLevel: move.unlockLevel, slot: move.slot, ultimateRank: ultimateMatch ? '3' : undefined };
       if (!current.learners.some(({ entry: learnerEntry }) => idFor(learnerEntry) === idFor(baseEntry))) current.learners.push(learner);
       byName.set(key, current);
     }
@@ -396,7 +397,7 @@ function SkillLearner({ learner }: { learner: SkillIndexEntry['learners'][number
   return (
     <Link href={`/evomon/${encodeURIComponent(idFor(learner.entry))}`} className="skill-learner" aria-label={`Open ${learner.entry.name}`} title={learner.entry.name} data-testid={`skill-learner-${idFor(learner.entry)}`}>
       <span className="skill-learner-art"><Artwork entry={learner.entry} variant="normal" /></span>
-      <span className="skill-learner-level">{learner.ultimateRange ? `ULT · ${learner.ultimateRange}` : learner.unlockLevel !== null ? `${learner.slot === 'ultimate' ? 'ULT · ' : ''}Lv ${learner.unlockLevel}` : 'Skill cache'}</span>
+      <span className="skill-learner-level">{learner.ultimateRank ? `ULT · ${learner.ultimateRank}` : learner.unlockLevel !== null ? `${learner.slot === 'ultimate' ? 'ULT · ' : ''}Lv ${learner.unlockLevel}` : 'Skill cache'}</span>
     </Link>
   );
 }
@@ -449,19 +450,19 @@ function Skills() {
                 ? <div className="skill-browser">
                   <div className="skill-results" role="listbox" aria-label="Skill results" data-testid="skill-results">
                     <div className="skill-results-heading">{filtered.length} skills</div>
-                    {filtered.map(({ key, move, displayName, ultimateRange, learners }) => {
+                    {filtered.map(({ key, move, displayName, ultimateRank, learners }) => {
                       const elementStyle = skillElementStyleFor(move.element);
                       const resultLevel = move.unlockLevel !== null ? `Lv.${move.unlockLevel}` : move.slot === 'ultimate' ? 'ULT' : 'Skill cache';
                       const ElementIcon = elementStyle ? BATTLE_MOVE_ICONS[elementStyle] : BATTLE_MOVE_ICONS.normal;
                       return <button type="button" role="option" aria-selected={selected?.key === key} aria-label={`${displayName}, ${move.element}, ${resultLevel}, ${learners.length} Mon`} className={`skill-result ${elementStyle ? `skill-result-${elementStyle}` : 'skill-result-default'} ${selected?.key === key ? 'selected' : ''}`} onClick={() => setSelectedKey(key)} key={key} data-testid={`skill-result-${displayName.toLowerCase().replaceAll(/[^a-z0-9]+/g, '-')}`}>
                         <span className="skill-result-icon" aria-hidden="true"><ElementIcon size={29} strokeWidth={2.5} fill={!elementStyle || elementStyle === 'normal' || elementStyle === 'fire' || elementStyle === 'light' || elementStyle === 'dragon' || elementStyle === 'bug' || elementStyle === 'poison' || elementStyle === 'grass' || elementStyle === 'electric' || elementStyle === 'water' || elementStyle === 'fighting' || elementStyle === 'ice' ? 'currentColor' : undefined} /></span>
-                        <span className="skill-result-name">{displayName}{ultimateRange ? ' - Ult' : ''}</span>
+                        <span className="skill-result-name">{displayName}{ultimateRank ? ' - Ult' : ''}</span>
                         <span className="skill-result-meta">{resultLevel}</span>
                       </button>;
                     })}
                   </div>
                   {selected && <article className="skill-detail" data-testid="skill-detail">
-                    <div className="skill-detail-top"><div><span className="move-level">{selected.ultimateRange ? `ULTIMATE ${selected.ultimateRange}` : selected.move.slot === 'ultimate' ? 'ULTIMATE RECORD' : 'LEARNABLE RECORD'}</span><h2 className="font-display">{selected.displayName}</h2></div><span className="move-element">{selected.move.element}</span></div>
+                    <div className="skill-detail-top"><div><span className="move-level">{selected.ultimateRank ? `ULTIMATE ${selected.ultimateRank}` : selected.move.slot === 'ultimate' ? 'ULTIMATE RECORD' : 'LEARNABLE RECORD'}</span><h2 className="font-display">{selected.displayName}</h2></div><span className="move-element">{selected.move.element}</span></div>
                     <div className="move-tags">{selected.move.tags.map((tag) => <span className={`move-tag move-tag-${tag.toLowerCase().replaceAll(/[^a-z0-9]+/g, '-')}`} key={tag}>{tag}</span>)}</div>
                     <p className="skill-detail-description">{selected.move.description}</p>
                     <div className="skill-detail-stats"><span>Power <b>{selected.move.power ?? '—'}</b></span><span>Uses <b>{selected.move.uses ?? '—'}</b></span><span>{selected.move.unlockLevel === null ? 'Skill cache' : selected.move.obtained ?? 'Source unrecorded'}</span></div>
