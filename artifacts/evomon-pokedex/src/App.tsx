@@ -172,7 +172,6 @@ function Device({ children }: { children: ReactNode }) {
       <div className="device-bezel">
         {children}
       </div>
-      <div className="device-footer"><span className="speaker-lines" /><span>SELECT AN ENTRY TO OPEN FULL READINGS</span><span className="device-model">EV-01</span></div>
     </section>
   );
 }
@@ -200,7 +199,6 @@ function Home() {
           <Filters {...{ query, setQuery, element, setElement, stage, setStage, variant, setVariant, elements, stages }} />
           <div className="roster-heading" aria-hidden="true"><span>ART</span><span>DEX NO.</span><span>SPECIMEN NAME</span><span>ELEMENT</span><span>STAGE</span><span /></div>
           {isLoading ? <SkeletonRoster /> : filtered.length ? <div className="roster-scroll" role="list" aria-label="Evomon roster" data-testid="roster-scroll">{filtered.map((entry, index) => <EvomonRow key={idFor(entry)} entry={entry} index={index} variant={variant} />)}</div> : <EmptyCatalog filtered={filtering} onReset={clearFilters} />}
-          <div className="roster-footnote"><span>↑ ↓ Navigate roster</span><span>ENTER Open specimen</span><span>{variant === 'shiny' ? 'SHINY PLATES ACTIVE' : 'STANDARD PLATES ACTIVE'}</span></div>
         </Device>
       </main>
     </div>
