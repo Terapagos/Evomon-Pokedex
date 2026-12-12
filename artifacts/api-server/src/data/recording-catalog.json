@@ -3018,15 +3018,236 @@
       "baseStats": {},
       "shinyBaseStats": {},
       "shinyStatsRecorded": false,
-      "legendaryTrait": null,
-      "legendaryTraitEffect": null,
+      "legendaryTrait": "IceSig",
+      "legendaryTraitEffect": "After defeating: restores 2 Energy.",
       "catchLocation": "Not recorded",
       "eventStatus": "Not recorded",
       "evolutionLine": [
         "Rimehart"
       ],
-      "moves": [],
-      "sourceUrl": "https://i.e-z.host/%F0%9F%93%B8/r8gb8rb1.png"
+      "moves": [
+        {
+          "name": "Flash Strike",
+          "element": "normal",
+          "category": "special",
+          "description": "Deals Special damage to one target.",
+          "obtained": "via Level up.",
+          "unlockLevel": 1,
+          "slot": "level",
+          "power": "40",
+          "uses": 30,
+          "tags": [
+            "Sp. Atk",
+            "Single target"
+          ]
+        },
+        {
+          "name": "Fighting Will 1",
+          "element": "normal",
+          "category": "status",
+          "description": "Increases SpA by 5.",
+          "obtained": "via Level up.",
+          "power": "—",
+          "uses": 15,
+          "tags": [
+            "Support",
+            "Single target"
+          ],
+          "unlockLevel": 1,
+          "slot": "level"
+        },
+        {
+          "name": "Snow Clear",
+          "element": "ice",
+          "category": "special",
+          "description": "Deals Special damage to the target, and removes the target's stat boosts.",
+          "obtained": "via Level up.",
+          "unlockLevel": 10,
+          "slot": "level",
+          "power": "50",
+          "uses": 20,
+          "tags": [
+            "Sp. Atk",
+            "Support",
+            "Single target"
+          ]
+        },
+        {
+          "name": "Frostbite",
+          "element": "ice",
+          "category": "status",
+          "description": "Inflicts 4 stacks of [Frostbite] to one target.",
+          "obtained": "via Level up.",
+          "unlockLevel": 20,
+          "slot": "level",
+          "power": "—",
+          "uses": 10,
+          "tags": [
+            "Status condition",
+            "Single target"
+          ]
+        },
+        {
+          "name": "Icy Wind",
+          "element": "ice",
+          "category": "special",
+          "description": "Deals Special damage to the target, and inflicts 1 stack of [Frostbite].",
+          "obtained": "via Level up.",
+          "unlockLevel": 40,
+          "slot": "level",
+          "power": "50",
+          "uses": 20,
+          "tags": [
+            "Sp. Atk",
+            "Status condition",
+            "Single target"
+          ]
+        },
+        {
+          "name": "Purge Beam",
+          "element": "light",
+          "category": "special",
+          "description": "Deals Special damage to the target, clear your evomon's debuff instantly. Your evomon immune to status conditions for 2 turns.",
+          "obtained": "via Level up.",
+          "power": "75",
+          "uses": 15,
+          "tags": [
+            "Sp. Atk",
+            "Support",
+            "Single target"
+          ],
+          "unlockLevel": 50,
+          "slot": "level"
+        },
+        {
+          "name": "Radiance",
+          "element": "light",
+          "category": "status",
+          "description": "Gains 4 stacks of [Sun's Grace].",
+          "obtained": "via Level up.",
+          "power": "—",
+          "uses": 10,
+          "tags": [
+            "Support",
+            "Single target"
+          ],
+          "unlockLevel": 60,
+          "slot": "level"
+        },
+        {
+          "name": "Hail",
+          "element": "ice",
+          "category": "special",
+          "description": "Deals Special damage to all targets, and inflicts 1 stack of [Frostbite].",
+          "obtained": "via Level up.",
+          "unlockLevel": 70,
+          "slot": "level",
+          "power": "55",
+          "uses": 10,
+          "tags": [
+            "Sp. Atk",
+            "Status condition",
+            "AoE"
+          ]
+        },
+        {
+          "name": "Dawnstrike",
+          "element": "light",
+          "category": "special",
+          "description": "Deals Special damage to the target; Your Evomon gains 1 stack of [Sun's Grace].",
+          "obtained": "via Level up.",
+          "power": "85",
+          "uses": 10,
+          "tags": [
+            "Sp. Atk",
+            "Support",
+            "Single target"
+          ],
+          "unlockLevel": 90,
+          "slot": "level"
+        },
+        {
+          "name": "Agile Focus",
+          "element": "normal",
+          "category": "status",
+          "description": "Increases SpA by 6 and Spe by 1.",
+          "power": "—",
+          "uses": 10,
+          "tags": [
+            "Support",
+            "Single target"
+          ],
+          "obtained": "via Level up.",
+          "unlockLevel": 100,
+          "slot": "level"
+        },
+        {
+          "name": "Frostbite Sting",
+          "element": "ice",
+          "category": "special",
+          "description": "Deals Special damage to the target, and inflicts 1 stack of [Frostbite].",
+          "obtained": "via Level up.",
+          "unlockLevel": 120,
+          "slot": "level",
+          "power": "100",
+          "uses": 5,
+          "tags": [
+            "Sp. Atk",
+            "Status condition",
+            "Single target"
+          ]
+        },
+        {
+          "name": "Starlight Fall",
+          "element": "light",
+          "category": "special",
+          "description": "Deals Special damage to the target with +1 Priority. Restores 1 Ultimate Energy.",
+          "power": "100",
+          "uses": 5,
+          "tags": [
+            "Sp. Atk",
+            "Priority",
+            "Support",
+            "Single target"
+          ],
+          "obtained": "via Level up.",
+          "unlockLevel": 140,
+          "slot": "level"
+        },
+        {
+          "name": "World Rime 3",
+          "element": "ice",
+          "category": "special",
+          "description": "Deals Special damage to the target. If damage dealt is greater than 300, restores HP equal to 50% of the damage dealt; otherwise, increases SpA by 5.",
+          "obtained": "Ultimate (rank III recorded by owner).",
+          "unlockLevel": 150,
+          "slot": "ultimate",
+          "power": "200",
+          "uses": null,
+          "tags": [
+            "Sp. Atk",
+            "Support",
+            "Single target"
+          ]
+        },
+        {
+          "name": "Radiance Cannon",
+          "element": "light",
+          "category": "special",
+          "description": "Deals Special damage to the target; If your Evomon has 4 or less Ultimate Energy, restores 1 Ultimate Energy.",
+          "obtained": "Skill Cache (owner-confirmed).",
+          "unlockLevel": null,
+          "slot": "cache",
+          "power": "120",
+          "uses": 5,
+          "tags": [
+            "Sp. Atk",
+            "Support",
+            "Single target"
+          ]
+        }
+      ],
+      "sourceUrl": "https://i.e-z.host/%F0%9F%93%B8/dtwsuz5e.gif"
     },
     {
       "id": "ginghex",
